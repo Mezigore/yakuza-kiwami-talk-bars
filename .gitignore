@@ -4,3 +4,5 @@ publish.sh
 results.log
 dragontweak-conversation-bars.patch
 PR-DragonTweak.md
+issue-for-AnyAspectRatio.md
+publish-all.sh
